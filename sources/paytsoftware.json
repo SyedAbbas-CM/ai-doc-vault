@@ -1,0 +1,6 @@
+{
+  "id": "paytsoftware",
+  "type": "docsify",
+  "base_url": "https://docs.paytsoftware.com/",
+  "output_dir": "mirrors/paytsoftware"
+}
